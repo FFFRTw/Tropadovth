@@ -1,0 +1,1 @@
+// Arquivo removido - use /blacklist para gerenciar bloqueios

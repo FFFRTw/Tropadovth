@@ -1,0 +1,1 @@
+// Comando removido - use /blacklist para gerenciar usuários
